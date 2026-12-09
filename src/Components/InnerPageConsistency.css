@@ -1,0 +1,51 @@
+/* Shared typography and content alignment for every route except the Home Page. */
+html.inner-page,
+html.inner-page body {
+  font-family: 'Manrope', Arial, sans-serif;
+}
+
+html.inner-page h1,
+html.inner-page h2,
+html.inner-page h3,
+html.inner-page h4,
+html.inner-page h5,
+html.inner-page h6 {
+  font-family: 'Manrope', Arial, sans-serif !important;
+}
+
+html.inner-page h1 { font-size: clamp(2.25rem, 4vw, 3.25rem) !important; }
+html.inner-page h2 { font-size: clamp(1.55rem, 2.6vw, 2rem) !important; }
+html.inner-page h3 { font-size: 1.25rem !important; }
+html.inner-page h4,
+html.inner-page h5,
+html.inner-page h6 { font-size: 1.05rem !important; }
+
+html.inner-page p {
+  font-family: 'Manrope', Arial, sans-serif !important;
+  font-size: 1rem !important;
+  line-height: 1.7;
+}
+
+html.inner-page main > section[class*="content"],
+html.inner-page main > section[class*="copy"],
+html.inner-page main > section[class*="result"],
+html.inner-page main > div[class*="content"],
+html.inner-page .prajnya-profile-page > section {
+  box-sizing: border-box;
+  width: min(100% - 48px, 1100px) !important;
+  max-width: 1100px !important;
+  margin-right: auto !important;
+  margin-left: auto !important;
+  padding-right: 0 !important;
+  padding-left: 0 !important;
+}
+
+@media (max-width: 640px) {
+  html.inner-page main > section[class*="content"],
+  html.inner-page main > section[class*="copy"],
+  html.inner-page main > section[class*="result"],
+  html.inner-page main > div[class*="content"],
+  html.inner-page .prajnya-profile-page > section {
+    width: calc(100% - 32px) !important;
+  }
+}

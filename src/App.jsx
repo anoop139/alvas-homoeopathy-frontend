@@ -123,6 +123,7 @@ function PageTitle() {
 
   useEffect(() => {
     document.title = pageTitles[pathname] ?? "Alva's Homeopathic Medical College"
+    document.documentElement.classList.toggle('inner-page', pathname !== '/')
     window.scrollTo(0, 0)
   }, [pathname])
 
