@@ -1,12 +1,14 @@
 /* Shared hover feedback for paragraph cards and paragraph grids. */
 [class*="card"]:has(p),
 [class*="grid"] > *:has(p),
+.opd-units > *,
 .about-college-placeholder > .AboutCollege {
   transition: transform 300ms ease, background-color 300ms ease, box-shadow 300ms ease;
 }
 
 [class*="card"]:has(p):hover,
 [class*="grid"] > *:has(p):hover,
+.opd-units > *:hover,
 .about-college-placeholder > .AboutCollege:hover {
   transform: scale(1.02);
   background-color: rgba(232, 241, 234, 0.96);
@@ -25,6 +27,7 @@
 @media (prefers-reduced-motion: reduce) {
   [class*="card"]:has(p),
   [class*="grid"] > *:has(p),
+  .opd-units > *,
   .about-college-placeholder > .AboutCollege,
   .about-college-campus {
     transition: none;
