@@ -43,14 +43,32 @@
   font-weight: 700;
   text-decoration: none;
   cursor: pointer;
+  transition: transform 220ms ease, filter 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.home-topic-nav__tabs:hover button:not(:hover),
+.home-topic-nav__tabs:hover a:not(:hover),
+.home-topic-nav__tabs:focus-within button:not(:focus-visible),
+.home-topic-nav__tabs:focus-within a:not(:focus-visible) {
+  filter: blur(2px);
 }
 
 .home-topic-nav__tabs button:hover,
 .home-topic-nav__tabs button:focus-visible,
 .home-topic-nav__tabs a:hover,
 .home-topic-nav__tabs a:focus-visible {
+  position: relative;
+  z-index: 1;
+  transform: scale(1.16);
   border-color: rgba(20, 63, 57, 0.32);
-  box-shadow: 0 8px 24px rgba(20, 63, 57, 0.08);
+  box-shadow: 0 12px 30px rgba(20, 63, 57, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-topic-nav__tabs button,
+  .home-topic-nav__tabs a {
+    transition: none;
+  }
 }
 
 .home-dialog-backdrop {
