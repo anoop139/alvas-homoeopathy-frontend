@@ -1,18 +1,37 @@
 /* Shared hover feedback for paragraph cards and paragraph grids. */
+main {
+  animation: page-enter 480ms ease-out;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+  }
+}
+
 [class*="card"]:has(p),
 [class*="grid"] > *:has(p),
 .opd-units > *,
 .about-college-placeholder > .AboutCollege {
-  transition: transform 300ms ease, background-color 300ms ease, box-shadow 300ms ease;
+  transition:
+    transform 300ms ease,
+    background-color 300ms ease,
+    box-shadow 300ms ease,
+    border-color 300ms ease,
+    backdrop-filter 300ms ease;
 }
 
 [class*="card"]:has(p):hover,
 [class*="grid"] > *:has(p):hover,
 .opd-units > *:hover,
 .about-college-placeholder > .AboutCollege:hover {
-  transform: scale(1.02);
-  background-color: rgba(232, 241, 234, 0.96);
-  box-shadow: 0 14px 32px rgba(13, 42, 40, 0.12);
+  transform: translateY(-4px) scale(1.01);
+  background-color: rgba(232, 241, 234, 0.88);
+  border-color: rgba(255, 255, 255, 0.76);
+  backdrop-filter: blur(10px) saturate(1.08);
+  box-shadow:
+    0 16px 34px rgba(13, 42, 40, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
 }
 
 .about-college-campus {
@@ -25,6 +44,17 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  main {
+    animation: none;
+  }
+
+  [class*="card"]:has(p):hover,
+  [class*="grid"] > *:has(p):hover,
+  .opd-units > *:hover,
+  .about-college-placeholder > .AboutCollege:hover {
+    transform: none;
+  }
+
   [class*="card"]:has(p),
   [class*="grid"] > *:has(p),
   .opd-units > *,
