@@ -31,9 +31,9 @@
   border-radius: 16px;
   background: linear-gradient(120deg, #142a26 0%, #285344 100%);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.8rem, 4vw, 3rem);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.1;
   box-shadow: 0 10px 26px rgba(20, 42, 38, 0.18);
 }
@@ -77,12 +77,13 @@
 }
 
 .department-of-yoga-faculty > h2 {
+  font-weight: 600;
   margin: 0 0 18px;
   padding: 10px 16px;
   border-radius: 10px;
   background: linear-gradient(100deg, #24364b, #36536b);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.7rem, 3vw, 2.2rem);
   text-align: center;
 }

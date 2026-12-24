@@ -28,9 +28,9 @@
   border-radius: 16px;
   background: linear-gradient(120deg, #173b46 0%, #176b68 100%);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.65rem, 3.8vw, 2.7rem);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.05;
   box-shadow: 0 14px 34px rgba(23, 59, 70, 0.18);
 }
@@ -75,12 +75,13 @@
 }
 
 .pathology-microbiology-faculty-section > h2 {
+  font-weight: 600;
   margin: 0 0 18px;
   padding: 10px 16px;
   border-radius: 10px;
   background: linear-gradient(100deg, #173b46, #176b68);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.7rem, 3vw, 2.2rem);
 }
 

@@ -27,9 +27,9 @@
   border-radius: 16px;
   background: linear-gradient(120deg, #24364b 0%, #36536b 100%);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.65rem, 3.8vw, 2.7rem);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.05;
   box-shadow: 0 10px 26px rgba(25, 43, 61, 0.16);
 }
@@ -75,12 +75,13 @@
 }
 
 .community-medicine-faculty > h2 {
+  font-weight: 600;
   margin: 0 0 18px;
   padding: 10px 16px;
   border-radius: 10px;
   background: linear-gradient(100deg, #24364b, #36536b);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.7rem, 3vw, 2.2rem);
 }
 

@@ -71,7 +71,7 @@
 .prajnya-overview__title { grid-column: 1 / -1; margin: 0 0 -8px; color: #123b36; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.2rem, 4vw, 3.4rem); font-weight: 600; letter-spacing: -.035em; line-height: 1; text-align: center; }
 .prajnya-overview__portrait { position: relative; align-self: center; width: 100%; }
 .prajnya-overview__portrait img { width: 100%; height: auto; aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: center 28%; box-shadow: 0 22px 46px rgba(17,48,42,.18); }
-.prajnya-details-section__heading h2 { margin: 0; color: #123b36; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.35rem, 4.4vw, 3.8rem); font-weight: 600; letter-spacing: -.035em; line-height: .98; }
+.prajnya-details-section__heading h2 { margin: 0; color: #123b36; font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; font-size: clamp(2.35rem, 4.4vw, 3.8rem); font-weight: 600; letter-spacing: -.035em; line-height: .98; }
 
 .prajnya-details-section { min-width: 0; padding: 0; }
 .prajnya-details-section__heading { margin: 0 0 20px; text-align: left; }

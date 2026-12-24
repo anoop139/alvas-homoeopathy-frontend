@@ -27,7 +27,7 @@
 .nss-page__heading h1 {
   margin: 0;
   color: #fff;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2rem, 4vw, 2.7rem);
   font-weight: 600;
   letter-spacing: .015em;
@@ -87,6 +87,8 @@
 }
 
 .nss-event__header h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   max-width: 850px;
   margin: 0;
   color: #174f48;
@@ -179,6 +181,7 @@
   border-radius: 10px;
   background: #e8eeeb;
   object-fit: cover;
+  object-position: 50% 20%;
 }
 
 .nss-event__button {

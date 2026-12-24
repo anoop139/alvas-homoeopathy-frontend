@@ -33,10 +33,11 @@
 }
 
 .bulletin-contact-page__heading h1 {
+  font-weight: 600;
   display: table;
   margin: 0 auto 0.6rem;
   color: #f1ca83;
-  font-family: Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2.3rem, 5vw, 3.5rem);
   line-height: 1.1;
 }
@@ -175,6 +176,8 @@
 }
 
 .bulletin-contact-detail h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   margin: 0 0 0.45rem;
   color: #fff;
   font-size: 1.15rem;

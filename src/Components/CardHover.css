@@ -28,7 +28,7 @@ main {
   transform: translateY(-4px) scale(1.01);
   background-color: rgba(232, 241, 234, 0.88);
   border-color: rgba(255, 255, 255, 0.76);
-  backdrop-filter: blur(10px) saturate(1.08);
+  backdrop-filter: blur(8px) saturate(1.08);
   box-shadow:
     0 16px 34px rgba(13, 42, 40, 0.14),
     inset 0 1px 0 rgba(255, 255, 255, 0.55);
@@ -44,6 +44,14 @@ main {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
   main {
     animation: none;
   }

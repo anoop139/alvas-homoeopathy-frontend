@@ -37,9 +37,9 @@
     radial-gradient(ellipse at 88% 18%, rgba(255, 207, 159, 0.2), transparent 34%),
     linear-gradient(120deg, #62364a 0%, #914b48 100%);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.65rem, 3.8vw, 2.7rem);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.05;
   box-shadow: 0 12px 32px rgba(98, 54, 74, 0.18);
 }
@@ -89,12 +89,13 @@
 }
 
 .homoeopathic-pharmacy-faculty-heading {
+  font-weight: 600;
   margin: 0 0 20px;
   padding: 10px 16px;
   border-radius: 10px;
   background: var(--forest-deep, #0d2a28);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.7rem, 3vw, 2.2rem);
   text-align: center;
 }
@@ -125,11 +126,12 @@
 }
 
 .homoeopathic-pharmacy-faculty-card h2 {
+  font-weight: 600;
   margin: 0;
   padding: 14px 16px 8px;
   background: #e8efeb;
   color: var(--forest-deep, #0d2a28);
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: 1.35rem;
   text-align: center;
 }

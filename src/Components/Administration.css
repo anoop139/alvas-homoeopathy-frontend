@@ -26,7 +26,8 @@
 .administration-section__heading h1 {
   margin: 0 0 12px;
   color: #143f39;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-weight: 600;
   font-size: clamp(2.25rem, 5vw, 3.5rem);
   line-height: 1;
 }

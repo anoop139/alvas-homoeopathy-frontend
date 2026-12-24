@@ -28,9 +28,9 @@
     radial-gradient(ellipse at 88% 18%, rgba(147, 197, 253, 0.2), transparent 34%),
     linear-gradient(120deg, #263d62 0%, #315f85 100%);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.65rem, 3.8vw, 2.7rem);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.05;
   box-shadow: 0 12px 32px rgba(38, 61, 98, 0.16);
 }
@@ -79,12 +79,13 @@
 }
 
 .human-physiology-biochemistry-faculty-section > h2 {
+  font-weight: 600;
   margin: 0 0 18px;
   padding: 10px 16px;
   border-radius: 10px;
   background: #263d62;
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.7rem, 3vw, 2.2rem);
 }
 

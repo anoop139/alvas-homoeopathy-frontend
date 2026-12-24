@@ -48,7 +48,7 @@
   background: #e7eded;
 }
 
-.event-card__copy {.event-card__image--flyer {
+.event-card__image--flyer {
   max-height: 460px;
   aspect-ratio: auto;
   object-fit: contain;
@@ -56,9 +56,10 @@
   padding: 12px;
   background: #eef3f3;
 }
+
+.event-card__copy {
   padding: clamp(20px, 4vw, 30px);
 }
-
 .event-card__date {
   margin: 0 0 8px;
   color: #687a7b;
@@ -66,12 +67,7 @@
   font-weight: 600;
 }
 
-.event-card h2 {
-  margin: 0;
-  color: #174f48;
-  font-size: clamp(1.2rem, 2.5vw, 1.55rem);
-  line-height: 1.35;
-}
+
 
 .event-card__description {
   margin: 14px 0 0;
@@ -171,7 +167,14 @@
   color: #fff;
   text-align: center;
 }
-
+.event-card h2 {
+  margin: 0;
+  color: #174f48;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.35rem, 2.6vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.25;
+}
 .events-archive--empty {
   background: transparent;
   color: #202b35;
@@ -189,7 +192,9 @@
 
 .events-archive h2 {
   margin: 0;
-  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.65rem, 3vw, 2.15rem);
+  font-weight: 600;
 }
 
 .provenio-topics {
@@ -227,9 +232,9 @@
 
 .provenio-archive-button:hover,
 .provenio-archive-button:focus-visible {
-  border-color: #fff;
+
   background: #f1f5f9;
-  color: #0b3c29;
+  
 }
 
 .provenio-archive-button:disabled {

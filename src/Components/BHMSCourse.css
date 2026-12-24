@@ -36,7 +36,7 @@
 .bhms-course-heading h1 {
   margin: 0;
   color: var(--forest-deep);
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2.1rem, 4vw, 3rem);
   font-weight: 600;
   line-height: 1;

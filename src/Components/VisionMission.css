@@ -6,6 +6,8 @@
 }
 
 .vision-mission-page > h1 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   margin: 12px 0 20px;
   text-align: center;
   padding-top: 40px;
@@ -30,6 +32,7 @@
   margin: 0;
   border-radius: 16px;
   object-fit: cover;
+  object-position: 50% 20%;
 }
 
 .vision-mission-copy {
@@ -49,9 +52,10 @@
 }
 
 .vision-mission-statement h2 {
+  font-weight: 600;
   margin: 0 0 8px;
   color: var(--forest-deep);
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.6rem, 2.5vw, 2rem);
   line-height: 1;
 }
@@ -114,7 +118,7 @@
 .vision-mission-content__heading h1 {
   margin: 0;
   color: var(--forest-deep);
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2.6rem, 5vw, 4.4rem);
   font-weight: 600;
   line-height: 1;
@@ -154,14 +158,17 @@
 }
 
 .vision-mission-card h2 {
+  font-weight: 600;
   margin: 0 0 16px;
   color: var(--forest-deep);
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.8rem, 3vw, 2.6rem);
   line-height: 1;
 }
 
 .vision-mission-card--accent h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   color: var(--white);
 }
 
@@ -178,6 +185,8 @@
 
 @media (max-width: 700px) {
   .vision-mission-page > h1 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
     margin: 18px 0;
   }
 
@@ -219,6 +228,8 @@
 
 @media (min-width: 701px) and (max-height: 720px) {
   .vision-mission-page > h1 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
     margin: 6px 0 12px;
   }
 

@@ -58,7 +58,7 @@
 .chairperson-message__content h1 {
   margin: 0 0 16px;
   color: var(--forest-deep);
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2.2rem, 5vw, 3.6rem);
   font-weight: 600;
   letter-spacing: 0;
@@ -90,9 +90,9 @@
 .principal-identity h2 {
   margin: 0;
   color: var(--forest-deep);
-  font-family: 'Manrope', 'Segoe UI', sans-serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.1rem, 2.4vw, 1.45rem);
-  font-weight: 800;
+  font-weight: 600;
   letter-spacing: 0.04em;
 }
 
@@ -172,6 +172,8 @@
   }
 
   .chairperson-message__content h1 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
     margin-bottom: 12px;
   }
 

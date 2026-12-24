@@ -23,7 +23,7 @@
 .opd-hero__content { max-width: 680px; position: relative; z-index: 1; }
 .opd-eyebrow { margin: 0 0 14px; color: #a88140; font-size: .76rem; font-weight: 750; letter-spacing: .17em; text-transform: uppercase; }
 .opd-hero .opd-eyebrow { color: #e4c985; }
-.opd-hero h1 { margin: 0; color: #fff; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(3.2rem, 7vw, 5.6rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.05; }
+.opd-hero h1 { margin: 0; color: #fff; font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; font-size: clamp(3.2rem, 7vw, 5.6rem); font-weight: 600; letter-spacing: -.045em; line-height: 1.05; }
 .opd-hero__content > p:not(.opd-eyebrow) { max-width: 580px; margin: 22px 0 28px; color: rgba(255,255,255,.78); font-size: 1.08rem; line-height: 1.8; }
 .opd-hero__button { display: inline-flex; align-items: center; gap: 18px; padding: 13px 18px; border: 1px solid rgba(255,255,255,.35); border-radius: 3px; color: white; font-size: .9rem; text-decoration: none; transition: background .2s ease, color .2s ease; }
 .opd-hero__button:hover, .opd-hero__button:focus-visible { background: #fff; color: var(--opd-green); }
@@ -34,8 +34,8 @@
 .opd-central { display: grid; grid-template-columns: 1.2fr .8fr; grid-template-areas: 'units intro'; align-items: start; gap: clamp(42px, 8vw, 110px); padding-top: 20px; }
 .opd-central__intro { grid-area: intro; }
 .opd-units { grid-area: units; margin-top: 170px; margin-left: 0; padding: 28px; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid #e1e7df; border-radius: 8px; background: linear-gradient(145deg, #f1f5ef, #e8eee7); box-shadow: 0 12px 30px rgba(24,59,50,.08); }
-.opd-units__heading { grid-column: 1 / -1; margin: 0 0 8px; color: var(--opd-ink); font-family: Georgia, 'Times New Roman', serif; font-size: 1.6rem; font-weight: 500; text-align: center; }
-.opd-central__intro h2, .opd-section__heading h2 { margin: 0; color: var(--opd-ink); font-family: Georgia, 'Times New Roman', serif; font-size: clamp(2.25rem, 4vw, 3rem); font-weight: 500; letter-spacing: -.035em; }
+.opd-units__heading { grid-column: 1 / -1; margin: 0 0 8px; color: var(--opd-ink); font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; font-size: 1.6rem; font-weight: 600; text-align: center; }
+.opd-central__intro h2, .opd-section__heading h2 { margin: 0; color: var(--opd-ink); font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif; font-size: clamp(2.25rem, 4vw, 3rem); font-weight: 600; letter-spacing: -.035em; }
 .opd-central__intro > p:not(.opd-eyebrow) { color: var(--opd-muted); line-height: 1.8; }
 .opd-central__intro > .opd-central__address {
   position: relative;

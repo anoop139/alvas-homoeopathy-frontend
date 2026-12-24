@@ -5,6 +5,11 @@
     linear-gradient(140deg, #f8faf8 0%, #f1f5f2 48%, #f8f6ef 100%);
 }
 
+.about-section .section-heading h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+}
+
 .home-topic-nav {
   margin: 0 auto;
   text-align: center;
@@ -113,9 +118,10 @@
 }
 
 .home-dialog > h2 {
+  font-weight: 600;
   margin: 0 48px 24px 0;
   color: var(--forest-deep);
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2rem, 4vw, 3rem);
 }
 
@@ -311,6 +317,7 @@
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  object-position: 50% 20%;
 }
 
 .home-activity__card > div {

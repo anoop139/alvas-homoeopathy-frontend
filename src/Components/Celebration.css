@@ -28,7 +28,7 @@ html {
   background: linear-gradient(120deg, #123d37 0%, #1d6255 58%, #287566 100%);
   box-shadow: 0 12px 28px rgb(18 61 55 / 16%);
   color: #fff;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2rem, 4vw, 2.7rem);
   font-weight: 600;
   letter-spacing: .015em;
@@ -88,6 +88,8 @@ html {
 }
 
 .celebration-card h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   margin: 0 calc(-1 * clamp(20px, 4vw, 30px));
   padding: 13px clamp(20px, 4vw, 30px);
   border-left: 4px solid #b99a58;
@@ -158,6 +160,7 @@ html {
   border-radius: 8px;
   background: #e7eded;
   object-fit: cover;
+  object-position: 50% 20%;
 }
 
 .celebration-card__missing-image {

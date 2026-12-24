@@ -25,9 +25,9 @@
   border-radius: 16px;
   background: #f0edf7;
   color: var(--forest-deep, #0d2a28);
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.65rem, 3.8vw, 2.7rem);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.05;
   box-shadow: 0 12px 32px rgba(13, 42, 40, 0.08);
 }
@@ -84,12 +84,13 @@
 }
 
 .homoeopathic-repertory-faculty-section > h2 {
+  font-weight: 600;
   margin: 0 0 12px;
   padding: 6px 12px;
   border-radius: 10px;
   background: var(--forest-deep, #0d2a28);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.45rem, 2.5vw, 1.8rem);
 }
 
@@ -179,6 +180,8 @@
   }
 
   .homoeopathic-repertory-content h1 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
     padding: clamp(10px, 1.6vw, 16px);
     font-size: clamp(1.65rem, 3.8vw, 2.7rem);
   }

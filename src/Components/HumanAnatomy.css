@@ -28,9 +28,9 @@
     radial-gradient(ellipse at 88% 18%, rgba(94, 234, 212, 0.2), transparent 34%),
     linear-gradient(120deg, #164e63 0%, #0f766e 100%);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.65rem, 3.8vw, 2.7rem);
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1.05;
   box-shadow: 0 12px 32px rgba(107, 131, 12, 0.16);
 }
@@ -79,12 +79,13 @@
 }
 
 .human-anatomy-faculty-section > h2 {
+  font-weight: 600;
   margin: 0 0 18px;
   padding: 10px 16px;
   border-radius: 10px;
   background: var(--forest-deep, #0d2a28);
   color: #fff;
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(1.7rem, 3vw, 2.2rem);
 }
 

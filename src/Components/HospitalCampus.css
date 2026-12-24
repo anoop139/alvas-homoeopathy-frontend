@@ -41,6 +41,7 @@
   height: clamp(220px, 30vw, 340px);
   border-radius: 8px;
   object-fit: cover;
+  object-position: 50% 20%;
 }
 
 #mulky-general-health-camp .hospital-camp-card__gallery {
@@ -52,6 +53,7 @@
   width: 100%;
   height: 300px;
   object-fit: cover;
+  object-position: 50% 20%;
 }
 
 #school-health-camp .hospital-camp-card__gallery {
@@ -93,6 +95,7 @@
 #government-high-school-health-camp .hospital-camp-card__gallery img {
   height: 380px;
   object-fit: cover;
+  object-position: 50% 20%;
 }
 
 #government-school-anganawady-camp .hospital-camp-card__gallery {
@@ -113,6 +116,8 @@
 }
 
 .hospital-campus-hero h1 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   margin: 14px 0;
   font-size: clamp(2.4rem, 6vw, 4.6rem);
   line-height: 1.05;
@@ -142,6 +147,8 @@
 }
 
 .hospital-campus-content__intro h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   margin: 12px 0;
   color: #173b35;
   font-size: clamp(1.8rem, 4vw, 2.7rem);
@@ -210,6 +217,8 @@
 }
 
 .hospital-camps__heading h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   margin: 12px 0;
   font-size: clamp(1.8rem, 4vw, 2.7rem);
 }

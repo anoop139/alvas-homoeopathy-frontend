@@ -24,9 +24,10 @@
 }
 
 .general-infrastructures__heading h1 {
+  font-weight: 600;
   margin: 0;
   color: var(--forest-deep);
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2.2rem, 5vw, 3.5rem);
   line-height: 1;
 }
@@ -38,7 +39,8 @@
 }
 
 .college-council__heading h1 {
-  font-weight: 700;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  font-weight: 600;
   letter-spacing: 0.015em;
 }
 
@@ -76,6 +78,8 @@
 
 .general-infrastructures__card h2,
 .general-infrastructures__future h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   margin: 0 0 8px;
   color: var(--forest-deep);
   font-size: 1.1rem;
@@ -158,6 +162,8 @@
 }
 
 .general-infrastructures__clinical h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   margin: 0 0 10px;
   color: var(--forest-deep);
   font-size: 1.5rem;
@@ -182,6 +188,7 @@
   margin: 0 auto;
   border-radius: 12px;
   object-fit: cover;
+  object-position: 50% 20%;
 }
 
 .general-infrastructures__library-image + p {
@@ -196,10 +203,13 @@
   margin: 0 auto;
   border-radius: 12px;
   object-fit: cover;
+  object-position: 50% 20%;
 }
 
 .general-infrastructures__future h2,
 .general-infrastructures__future p {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   color: #fff;
 }
 
@@ -226,6 +236,8 @@
 }
 
 .general-infrastructures__heading h1 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   white-space: nowrap;
   font-size: clamp(1.5rem, 4vw, 3.5rem);
 }

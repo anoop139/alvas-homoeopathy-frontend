@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
-
 .about-college-placeholder {
   min-height: 100vh;
   background:
@@ -12,7 +10,8 @@ html.inner-page h1#about-college-title {
   margin: 28px auto;
   padding: 0 24px;
   color: var(--forest-deep);
-  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif !important;
+  font-weight: 600;
   font-size: clamp(2.5rem, 5vw, 4rem);
   line-height: 1;
 }
@@ -43,7 +42,7 @@ html.inner-page h1#about-college-title {
 .about-college-content__heading h1 {
   margin: 0;
   color: var(--forest-deep);
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2.6rem, 5vw, 4.4rem);
   font-weight: 600;
   line-height: 1;
@@ -56,6 +55,7 @@ html.inner-page h1#about-college-title {
   margin: 0 auto 36px;
   border-radius: 20px;
   object-fit: cover;
+  object-position: 50% 20%;
 }
 
 .about-college-content__copy {

@@ -38,9 +38,10 @@
 }
 
 .admission-procedure-heading h1 {
+  font-weight: 600;
   margin: 0;
   color: var(--forest-deep);
-  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2.4rem, 5vw, 3.4rem);
   line-height: 1.05;
 }
@@ -62,6 +63,8 @@
 }
 
 .admission-procedure-card h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   margin: 0 0 10px;
   color: var(--forest-deep);
   font-size: 1.25rem;

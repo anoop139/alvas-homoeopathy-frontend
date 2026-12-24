@@ -7,6 +7,8 @@
 .bulletin-home h2,
 .bulletin-home p,
 .bulletin-home figure {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   margin-top: 0;
 }
 
@@ -49,9 +51,9 @@
   max-width: 700px;
   margin-bottom: 1.25rem;
   color: #264b43;
-  font-family: Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 500;
+  font-weight: 600;
   line-height: 0.98;
 }
 
@@ -90,9 +92,9 @@
 .bulletin-home h2 {
   margin-bottom: 1rem;
   color: #264b43;
-  font-family: Georgia, serif;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2rem, 4vw, 3.4rem);
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1.1;
 }
 
@@ -154,9 +156,9 @@
 }
 
 .bulletin-feature h2 {
-  font-family: inherit;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: 1.35rem;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .bulletin-feature p {
@@ -175,6 +177,8 @@
 }
 
 .bulletin-team h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   color: #fff;
 }
 
@@ -249,6 +253,8 @@
 
 .bulletin-contact h2,
 .bulletin-contact address strong {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   color: #fff;
 }
 
@@ -307,6 +313,8 @@
 }
 
 .bulletin-feedback-form h2 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   color: #fff;
 }
 
@@ -388,6 +396,8 @@
   }
 
   .bulletin-hero h1 {
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
     font-size: clamp(2.5rem, 8vw, 3rem);
   }
 
