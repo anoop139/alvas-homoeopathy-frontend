@@ -12,7 +12,7 @@ function AboutCollage() {
       <p className="AboutCollege">
         As economy is growing, and world is getting flatter, people all over the world are becoming more and more
         conscious about their health &amp; wellbeing. This has driven a larger chunk of population towards exploring
-        the use of alternative means of curing aliments, which can be effective yet gentle on their body. Yes, you
+        the use of alternative means of curing ailments, which can be effective yet gentle on their body. Yes, you
         guessed it right it was this vacuum which has placed homoeopathy as the second most popular mode of
         therapeutic intervention practiced worldwide, according to WHO.
       </p>
