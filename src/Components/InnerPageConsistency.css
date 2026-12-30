@@ -23,6 +23,16 @@ html.inner-page p {
   line-height: 1.7;
 }
 
+@media (max-width: 768px) {
+  html.inner-page main p,
+  html.inner-page main [class*="card"] p,
+  html.inner-page [class*="card"] p,
+  html.inner-page .chairperson-message__body p {
+    font-size: 16px !important;
+    color: #4a5a53 !important;
+  }
+}
+
 html.inner-page main > section[class*="content"],
 html.inner-page main > section[class*="copy"],
 html.inner-page main > section[class*="result"],
