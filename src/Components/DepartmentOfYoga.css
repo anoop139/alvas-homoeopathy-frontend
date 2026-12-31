@@ -169,3 +169,11 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.department-of-yoga-faculty-card > img {
+  width: 60%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  margin-inline: auto;
+}
+
