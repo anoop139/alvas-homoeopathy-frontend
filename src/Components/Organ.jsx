@@ -147,7 +147,7 @@ function Organ() {
                           ? 'Registration No.'
                           : key.replace(/([A-Z])/g, ' $1').replace(/^./, (letter) => letter.toUpperCase())}
                       </dt>
-                      <dd>{value}</dd>
+                      <dd className={key === 'email' && faculty.name === 'Dr. Herald Roshan Pinto' ? 'organ-faculty-email--compact' : undefined}>{value}</dd>
                     </div>
                   ))}
                 </dl>
