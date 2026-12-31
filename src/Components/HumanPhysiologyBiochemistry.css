@@ -166,3 +166,11 @@
     grid-template-columns: 1fr;
   }
 }
+
+.human-physiology-biochemistry-faculty-card > img {
+  width: 60%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  margin-inline: auto;
+}
+

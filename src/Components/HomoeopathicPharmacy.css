@@ -183,3 +183,11 @@
     height: 300px;
   }
 }
+
+.homoeopathic-pharmacy-faculty-card > img {
+  width: 60%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  margin-inline: auto;
+}
+

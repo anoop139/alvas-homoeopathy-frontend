@@ -160,3 +160,11 @@
     grid-template-columns: 1fr;
   }
 }
+
+.forensic-medicine-toxicology-faculty-card > img {
+  width: 60%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  margin-inline: auto;
+}
+
