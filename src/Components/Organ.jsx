@@ -26,7 +26,7 @@ const facultyMembers = [
   },
   {
     photo: jijiKappilPhoto,
-    name: 'Dr. JiJi S Kappil',
+    name: 'Dr. Jiji S Kappil',
     abbreviation: 'JSK',
     qualification: 'B.H.M.S., MD (Hom) Organon',
     department: 'Organon',
