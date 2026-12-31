@@ -26,7 +26,7 @@ const facultyMembers = [
   },
   {
     photo: jijiKappilPhoto,
-    name: 'Dr. Jiji S Kappil',
+    name: 'Dr. JiJi S Kappil',
     abbreviation: 'JSK',
     qualification: 'B.H.M.S., MD (Hom) Organon',
     department: 'Organon',
@@ -133,11 +133,7 @@ function Organ() {
           <div className="organ-faculty-gallery">
             {facultyMembers.map(({ photo, ...faculty }) => (
               <article className="organ-faculty-card" key={faculty.name}>
-                <img
-                  className={faculty.name === 'Dr. Prajnya Alva M' ? 'organ-faculty-photo--prajnya' : undefined}
-                  src={photo}
-                  alt={faculty.name}
-                />
+                <img src={photo} alt={faculty.name} />
                 <h2>{faculty.name}</h2>
                 <dl className="organ-faculty-details">
                   {Object.entries(faculty).filter(([key]) => key !== 'name').map(([key, value]) => (
@@ -147,7 +143,7 @@ function Organ() {
                           ? 'Registration No.'
                           : key.replace(/([A-Z])/g, ' $1').replace(/^./, (letter) => letter.toUpperCase())}
                       </dt>
-                      <dd className={key === 'email' && faculty.name === 'Dr. Herald Roshan Pinto' ? 'organ-faculty-email--compact' : undefined}>{value}</dd>
+                      <dd className={key === 'email' ? 'organ-faculty-email' : undefined}>{value}</dd>
                     </div>
                   ))}
                 </dl>
