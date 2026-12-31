@@ -47,7 +47,7 @@
 .bulletin-editions-banner-label h1 {
   font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   margin: 0;
-  color: #f1f2e9;
+  color: #111827;
   font-size: clamp(2rem, 5.5vw, 4.5rem);
   font-weight: 600;
   line-height: 1.08;
@@ -72,6 +72,7 @@
   font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: clamp(2.6rem, 6vw, 4.5rem);
   font-weight: 600;
+  color: #111827;
 }
 
 .bulletin-editions-intro-content > p {
@@ -179,6 +180,16 @@
   font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   font-size: 1.25rem;
   font-weight: 600;
+  color: #111827;
+}
+
+.bulletin-edition-card[data-edition="5"] .bulletin-edition-info h2,
+.bulletin-edition-card[data-edition="8"] .bulletin-edition-info h2 {
+  color: #4b5563;
+}
+
+.bulletin-edition-card[data-edition="8"] .bulletin-edition-info h2 {
+  color: #374151;
 }
 
 .bulletin-edition-info p {
@@ -241,3 +252,4 @@
 @media (max-width: 420px) {
   .bulletin-edition-grid { grid-template-columns: 1fr; }
 }
+

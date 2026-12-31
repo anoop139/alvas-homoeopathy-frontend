@@ -50,7 +50,7 @@ function BuletinEditors() {
       <section className="bulletin-editions-list" aria-label="Bulletin editions">
         <div className="bulletin-edition-grid">
           {visibleEditions.map(({ year, quarter, number, period, cover, read, pdf }) => (
-            <article className="bulletin-edition-card" key={number}>
+            <article className="bulletin-edition-card" data-edition={number} key={number}>
               <div className="bulletin-edition-year">{year}</div>
               <a className="bulletin-edition-cover-link" href={insightUrl(read)} target="_blank" rel="noreferrer" aria-label={`Read edition ${number}`}>
                 <img
