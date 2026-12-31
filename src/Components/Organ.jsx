@@ -26,7 +26,7 @@ const facultyMembers = [
   },
   {
     photo: jijiKappilPhoto,
-    name: 'Dr. JiJi S Kappil',
+    name: 'Dr. Jiji S Kappil',
     abbreviation: 'JSK',
     qualification: 'B.H.M.S., MD (Hom) Organon',
     department: 'Organon',
@@ -141,9 +141,11 @@ function Organ() {
                       <dt>
                         {key === 'registrationNumber'
                           ? 'Registration No.'
+                          : key === 'contactNumber'
+                            ? 'Contact No.'
                           : key.replace(/([A-Z])/g, ' $1').replace(/^./, (letter) => letter.toUpperCase())}
                       </dt>
-                      <dd className={key === 'email' ? 'organ-faculty-email' : undefined}>{value}</dd>
+                      <dd className={key === 'email' ? 'organ-faculty-email' : key === 'contactNumber' ? 'organ-faculty-contact-number' : undefined}>{value}</dd>
                     </div>
                   ))}
                 </dl>
